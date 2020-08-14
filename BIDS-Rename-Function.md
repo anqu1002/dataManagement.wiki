@@ -12,7 +12,7 @@
 <ul>
 <li><samp>ses-</samp> subfolders is optional. If your data structure doesn't include that folder, the final filename will not contain the <samp>ses</samp> information. </li>
 <li>Although the <samp>.json</samp> files are optional in either <samp>anat</samp> folder and <samp>func</samp> folder, you will still need to contain them in any of the upper folders by following the bids requirement, e.g., <samp>my_dataset</samp>, <samp>sub-*</samp> and <samp>ses-*</samp> if they are absent in either <samp>anat</samp> folder and <samp>func</samp> folder.</li>
-<li>The original filenames should contain run number information, e.g., *_run-<num>_*</li>
+<li>The original filenames should contain run number information, e.g., *_run-12_*</li>
 </ul>
 
 &nbsp;
