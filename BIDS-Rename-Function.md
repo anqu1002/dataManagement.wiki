@@ -5,3 +5,5 @@
 <p>If you didn't use the bisweb function aforementioned, please make sure your dataset is organized into a data structure shown below:</p>
 
 <img src="https://user-images.githubusercontent.com/21129893/90298583-ce719b80-de60-11ea-9a7f-b638ebba9751.png" width = "200" height = "500">
+
+<p>where the blue and green indicate the required folders in your date structure. At least one of the <samp>anat</samp> folder and <samp>func</samp> folder should be in the structure. The BIDS Rename function can only process the data in the <samp>anat</samp> folder and <samp>func</samp> folder, so the data in the folders with the black name will not be processed. <b>Note</b> that, <samp>ses-</samp> subfolders is also optional. If your data structure doesn't include that folder, the final filename will not contain the <samp>ses</samp> information. </p>
