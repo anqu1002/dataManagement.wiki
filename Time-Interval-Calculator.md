@@ -29,7 +29,7 @@ python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed en
 &nbsp;
 <p>Below are two example screenshots of the output result:</p>
 
-<img src="https://user-images.githubusercontent.com/21129893/90296052-85b5e480-de58-11ea-80e2-920f5af16d09.png" width = "500" height = "150">
-<img src="https://user-images.githubusercontent.com/21129893/90296054-88183e80-de58-11ea-80be-90bdd28a100a.png" width = "500" height = "150">
+<img src="https://user-images.githubusercontent.com/21129893/90296052-85b5e480-de58-11ea-80e2-920f5af16d09.png" width = "300" height = "150">
+<img src="https://user-images.githubusercontent.com/21129893/90296054-88183e80-de58-11ea-80be-90bdd28a100a.png" width = "300" height = "150">
 
 <p>Both examples calculate the age in months info. The left image shows the result when the keyword we specified for the output age already exists in the demographic file, e.g., age. The previous age column will be overrode. The right image shows that result when the keyword we specified for the output age is not existed in the current keywords. Then there will be a new column created and appended to the right most. </p>
