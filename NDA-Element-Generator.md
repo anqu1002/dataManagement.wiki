@@ -16,7 +16,7 @@
 <p>Once you figure out which data dictionary should be used for the data submission, click into that page and download its Definition and Submission Template. </p>
 <p>Below is an example picture of one of the data dictionary structures, image03. You can find its Definition and Submission Template in the red rounded rectangle. </p>
 
-<img src="https://user-images.githubusercontent.com/21129893/90281075-fbf71e80-de39-11ea-986c-126600dd0296.png" width="1200" height="500" />
+<img src="https://user-images.githubusercontent.com/21129893/90281075-fbf71e80-de39-11ea-986c-126600dd0296.png" width="600" height="250" />
 
 &nbsp;
 <h4>2. Prepare the configuration files.</h4>
@@ -39,9 +39,9 @@
 python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lookUpTable -appx /path/to/appendix -demogr /path/to/demographics --bidspath /path/to/bidsDataset -elog /path/to/output_errorlog -o /path/to/output_file
 </code>
 
-<p>If you are able to invoke the function successfully, congratulations and you are very close to the light of the end of the tunnel! Move to the next step and you can get your result soon!</p>
+<p>If you are able to invoke the function successfully, congratulations and you are very close to seeing the light at the end of the tunnel! Move to the next step and you can get your result soon!</p>
 <p>If, unfortunately, the function failed, please carefully read the error message on your terminal and debug. Most of the time, a small spelling error / an unexpected space in your configuration files can result in the failure. Please double check your files and make sure everything is correct. </p>
-<p>You are also very welcomed to report issues of this repository. You can help improve this function by reporting issues in the Issues Tracker(under repository name). </p>
+<p>You are also very welcomed to report issues of this repository. You can help improve this function by reporting issues in the Issue Tracker(under repository name). </p>
 
 &nbsp;
 <h4>4. Fix all the warnings and errors and get your result</h4>
