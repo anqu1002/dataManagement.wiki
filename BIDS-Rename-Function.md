@@ -8,8 +8,20 @@
 
 <p>where the blue and green indicate the required folders in your date structure. At least one of the <samp>anat</samp> folder and <samp>func</samp> folder should be contained in your structure. The BIDS Rename Function can only process the data in the <samp>anat</samp> folder and <samp>func</samp> folder, so the data in other folders with the black names will not be processed. In either <samp>anat</samp> folder or <samp>func</samp> folder, only the NIFTI files are necessarily required. </p>
 
-<p><b>Note</b> that:</p> 
+<p><b>Note that:</b> </p> 
 <ul>
 <li><samp>ses-</samp> subfolders is optional. If your data structure doesn't include that folder, the final filename will not contain the <samp>ses</samp> information. </li>
 <li>Although the <samp>.json</samp> files are optional in either <samp>anat</samp> folder and <samp>func</samp> folder, you will still need to contain them in any of the upper folders by following the bids requirement, e.g., <samp>my_dataset</samp>, <samp>sub-*</samp> and <samp>ses-*</samp> if they are absent in either <samp>anat</samp> folder and <samp>func</samp> folder.</li>
+<li>The original filenames should contain run number information, e.g., *_run-<num>_*</li>
 </ul>
+
+&nbsp;
+<h4>Run the function</h4>
+<p>Before using this function, please make sure that your computer has installed <a href="https://github.com/bioimagesuiteweb/bisweb">BioImage Suite Web</a> library and configured its running environment. </p>
+
+<p>Next run the command line below:</p>
+<code>
+python3 biswebpy.py bidsRename -dgr /path/to/demographics --bidspath /path/to/dataset -elog error_log -log log_file -o output_command_file
+</code>
+
+<p>where the demographics </p>
