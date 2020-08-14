@@ -34,4 +34,4 @@ python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed en
 
 <p>Both examples calculate the age in months info. The left image shows the result when the keyword we specified for the output age already exists in the demographic file, e.g., age. The previous age column will be overrode. The right image shows that result when the keyword we specified for the output age is not existed in the current keywords, e.g., age_mo. Then there will be a new column created and appended to the right most. </p>
 
-<p>For some reasons, there will be warning/error messages even if the function can run successfully. Please check the error log file every time and try eliminate all the warnings and errors in it. </p>
+<p>For some reasons, there will be warning/error messages even if the function can run successfully. Please check the error log file every time and try to eliminate all the warnings and errors in it. </p>
