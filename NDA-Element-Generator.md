@@ -33,7 +33,7 @@
 &nbsp;
 <h4>3. Run bisweb ndaElementGenerator function</h4>
 <p>First of all, you need to install the <a href="https://github.com/bioimagesuiteweb/bisweb">BioImage Suite Web</a> library and configure its running environment.</p>
-<p>After everything is well configured, open your terminal and go to the <samp>bisweb/biswebpython</samp> directory.</p>
+<p>After everything is well configured, open a terminal and go to the <samp>bisweb/biswebpython</samp> directory.</p>
 <p>Next, run the command line below:</p>
 <code>
 python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lookUpTable -appx /path/to/appendix -demogr /path/to/demographics --bidspath /path/to/bidsDataset -elog /path/to/output_errorlog -o /path/to/output_file
