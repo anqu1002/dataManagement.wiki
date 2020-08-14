@@ -3,7 +3,7 @@
 &nbsp;
 <h3>How To Use:</h3>
 <ul>
-<li>Decide your NDA data dictionary structure that is needed to collect for the data submission.</li>
+<li>Decide your NDA data dictionary structure for the data submission.</li>
 <li>Prepare the configuration files.</li>
 <li>Run the bisweb ndaElementGenerator function.</li>
 <li>Fix all the warnings and errors, and get your data file.</li>
