@@ -24,4 +24,4 @@
 python3 biswebpy.py bidsRename -dgr /path/to/demographics --bidspath /path/to/dataset -elog error_log -log log_file -o output_command_file
 </code>
 
-<p>where the demographics </p>
+<p>where the <code>--bidspath</code> specifies the path to the dataset you want to rename into bids format. <code>-dgr</code> specifies the demographic file that contains the task order information for renaming the fMRI images with tasks. <code>-elog</code> flag denotes the output error log file, which contains all the warning/error messages during the function running. <code>-log</code> flag denotes the output log file, which records if the rename operation of each subject is completed.  <code>-o</code> flag denotes the output command file.  <code></code></p>
