@@ -16,7 +16,7 @@
 <p>Once you figure out which data dictionary should be used for the data submission, click into that page and download its Definition and Submission Template. </p>
 <p>Below is an example picture of one of the data dictionary structures, image03. You can find its Definition and Submission Template in the red rounded rectangle. </p>
 
-<img src="https://user-images.githubusercontent.com/21129893/90281075-fbf71e80-de39-11ea-986c-126600dd0296.png" width="1100" height="500" />
+<img src="https://user-images.githubusercontent.com/21129893/90281075-fbf71e80-de39-11ea-986c-126600dd0296.png" width="1200" height="500" />
 
 &nbsp;
 <h4>2. Prepare the configuration files.</h4>
