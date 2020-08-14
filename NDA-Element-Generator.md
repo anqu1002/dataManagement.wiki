@@ -6,7 +6,7 @@
 <li>Decide your NDA data dictionary structure that is needed to collect for the data submission.</li>
 <li>Prepare the configuration files.</li>
 <li>Run the bisweb ndaElementGenerator function.</li>
-<li>Fix all the potential warnings and errors, and get your data file.</li>
+<li>Fix all the warnings and errors, and get your data file.</li>
 </ul>
 
 &nbsp;
@@ -38,3 +38,13 @@
 <code>
 python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lookUpTable -appx /path/to/appendix -demogr /path/to/demographics --bidspath /path/to/bidsDataset -elog /path/to/output_errorlog -o /path/to/output_file
 </code>
+
+<p>If you are able to invoke the function successfully, congratulations and you are very close to the light of the end of the tunnel! Move to the next step and you can get your result soon!</p>
+<p>If, unfortunately, the function failed, please carefully read the error message on your terminal and debug. Most of the time, a small spelling error / an unexpected space in your configuration files can result in the failure. Please double check your files and make sure everything is correct. </p>
+<p>You are also very welcomed to report issues of this repository. You can help improve this function by reporting issues in the Issues Tracker(under repository name). </p>
+
+&nbsp;
+<h4>4. Fix all the warnings and errors and get your result</h4>
+<p>After successfully run the ndaElementsGenerator function, you will get two output files. One is an error message file and another is the output file you want.</p>
+<p>Sometimes, although the function can successfully run, there are still some elements which are not able to write into the output file for some reasons. The error message file records all these types of failures. Please carefully check all the warnings and errors in the error message file and try to eliminate all of them unless you are 100% sure that some of the warnings are okay. </p>
+<p>The last step is to carefully check the output file in order to make sure all the contents and their formats are exactly correct.</p>
