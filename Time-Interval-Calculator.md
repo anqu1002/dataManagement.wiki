@@ -12,14 +12,24 @@
 <p>To use this function, first of all, open a terminal and go to the <samp>bisweb/biswebpython</samp> directory.</p>
 <p>Next, run the command line below:</p>
 <code>
-python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed enddate -oupk output_string -elog error_log -o output_demographics
+python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed enddate -oupk output_string -elog error_log -o output_demographics -id "month"
 </code>
 
 &nbsp;
-<p>where the <code>-dgr</code> flag denotes the input demographic file. <code>-sd</code>flag denotes the keyword of the start date. <code>-ed</code> flag denotes the keyword of the end date. <code>-oup</code> flag denotes the keyword of the output age. <code>-elog</code> flag denotes the output error log file, which contains all the warning/error messages during the function running. <code>-o</code> flag denotes the output result, which is organized in the same format as the input demographic file.</p>
+<p>where the <code>-dgr</code> flag denotes the input demographic file. <code>-sd</code>flag denotes the keyword of the start date. <code>-ed</code> flag denotes the keyword of the end date. <code>-oup</code> flag denotes the keyword of the output age. <code>-elog</code> flag denotes the output error log file, which contains all the warning/error messages during the function running. <code>-o</code> flag denotes the output result, which is organized in the same format as the input demographic file. You also need to specify the identifier flag<code>-d</code> to indicate which type of age you want to calculate.</p>
 
 &nbsp;
 <p>Below is an example screenshot of the input demographic file.</p>
 <img src="https://user-images.githubusercontent.com/21129893/90294164-c95a1f80-de53-11ea-9ee2-d19a0b4710b4.png" width = "600" height = "180">
 <p>For the format of the demographic file, please find the detailed information in ???</p>
-<p>In the picture, the second line denotes the keywords and the lines after it denote the demographics of the subjects. To use this function, two columns are required at least. One is the column indicates the start date (see data in the yellow rounded rectangular) and anther is the column indicates the end date (see data in the green rounded rectangular). Other columns which are non-relevant to this function are okay to keep and will not be overrode, e.g., GUID, subj and sex in the picture.   </p>
+<p>In the picture, the second line denotes the keywords and the lines after it denote the demographics of the subjects. To use this function, two columns are required at least. One is the column indicates the start date (see data labeled in the yellow rounded rectangular) and anther is the column indicates the end date (see data labeled in the green rounded rectangular). Other columns which are non-relevant to this function are okay to keep and will not be overrode, e.g., GUID, subj and sex in the picture. </p>
+
+<p>This function will not operate directly on your original demographic file.It will save the output file with the filename and the output path you specified. The age information will be saved into the column with the keyword you specified in the command line. If the keyword of the output age is already exist, that column will be overrode in the output result.</p>
+
+&nbsp;
+<p>Below are two example screenshots of the output result:</p>
+
+<img src="https://user-images.githubusercontent.com/21129893/90296052-85b5e480-de58-11ea-80e2-920f5af16d09.png" width = "600" height = "180">
+<img src="https://user-images.githubusercontent.com/21129893/90296054-88183e80-de58-11ea-80be-90bdd28a100a.png" width = "600" height = "180">
+
+<p>Both examples calculate the age in months info. The left image shows the result when the keyword we specified for the output age already exists in the demographic file, e.g., age. The previous age column will be overrode. The right image shows that result when the keyword we specified for the output age is not existed in the current keywords. Then there will be a new column created and appended to the right most. </p>
