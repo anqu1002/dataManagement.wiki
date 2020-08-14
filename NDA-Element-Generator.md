@@ -42,7 +42,7 @@ python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lo
 &nbsp;
 <p>where <code>--bidspath</code> flag specifies the path of the dataset whose data needs to be collected and written into the template file. <code>-elog</code> flag denotes the output error log file, which contains the warning/error messages during the function running. <code>-o</code> flag denotes the output result, which is organized in the same format as the input template file. </p>
 
-<p> <b>NOTE</b> that the dataset <b>MUS</b>T be organized into BIDS format in advance. And currently this function can only work with NIFTI images. </p>
+<p> <b>NOTE</b> that the input dataset <b>MUS</b>T be organized into BIDS format in advance. And currently this function can only work with NIFTI images. </p>
 
 <p>If you are able to invoke the function successfully, congratulations and you are very close to seeing the light at the end of the tunnel! Move to the next step and you can get your result soon!</p>
 <p>If, unfortunately, the function failed, please carefully read the error message on your terminal and debug. Most of the time, a small spelling error / an unexpected space in your configuration files can result in the failure. Please double check your files and make sure everything is correct. </p>
