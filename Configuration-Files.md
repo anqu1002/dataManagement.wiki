@@ -14,7 +14,7 @@
 
 <p><b>Note that:</b></p>
 <ul>
-<li>To use BIDS Rename Function, <samp>subj</samp>, <samp>taskIntpn</samp> and <samp>taskOrder</samp> are necessarily required. And the subjectIDs in the <samp>subj</samp> column should be consistent with the subjectIDs in your original data structure. You can find the detailed data structure information in Prerequisite, <a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a></li>
+<li>To use BIDS Rename Function, <samp>subj</samp>, <samp>taskIntpn</samp> and <samp>taskOrder</samp> are necessarily required. The total number of the <samp>taskOrder</samp> should be consistent with the total number of fMRI images for every subject. If there is any number, e.g., number 7, exceeds the maximum index number of the existed tasks, e.g., task <samp>SST</samp>-index number 6, then the BIDS Rename Function will remove the corresponding image and json files. The subjectIDs in the <samp>subj</samp> column should be consistent with the subjectIDs in your original data structure. You can find the detailed data structure information in Prerequisite, <a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a></li>
 <li>To use NDA Element Genarator, please make sure that all the keywords are consistent with the matched elements in your lookup table. In addition, the subjectIDs in the <samp>subj</samp> column should be consistent with the subjectIDs in your original data structure. You can find the detailed data structure information in Prerequisite, <a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a>. </li>
 </ul>
 
