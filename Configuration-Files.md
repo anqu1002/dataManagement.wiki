@@ -1,4 +1,4 @@
-<h3>Demographic File</h3>
+<h2>Demographic File</h2>
 
 <p>Below is an example screenshot of the demographic file:</p>
 <img src="https://user-images.githubusercontent.com/21129893/90301332-3a5a0100-de6d-11ea-8582-b1ec5d1ef011.png">
@@ -19,6 +19,6 @@
 </ul>
 
 
-<h3>Lookup Table</h3>
+<h2>Lookup Table</h2>
 <p>Below is an example screenshot of the lookup table:</p>
 <img src="https://user-images.githubusercontent.com/21129893/90303116-611e3480-de79-11ea-96af-6eff6b4df4a0.png">
