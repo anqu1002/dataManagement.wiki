@@ -17,3 +17,8 @@
 <li>To use BIDS Rename Function, <samp>subj</samp>, <samp>taskIntpn</samp> and <samp>taskOrder</samp> are necessarily required. And the subjectIDs in the <samp>subj</samp> column should be consistent with the subjectIDs in your original data structure. You can find the detailed data structure information in Prerequisite, <a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a></li>
 <li>To use NDA Element Genarator, please make sure that all the keywords are consistent with the matched elements in your lookup table. In addition, the subjectIDs in the <samp>subj</samp> column should be consistent with the subjectIDs in your original data structure. You can find the detailed data structure information in Prerequisite, <a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a>. </li>
 </ul>
+
+
+<h3>Lookup Table</h3>
+<p>Below is an example screenshot of the lookup table:</p>
+<img src="https://user-images.githubusercontent.com/21129893/90303116-611e3480-de79-11ea-96af-6eff6b4df4a0.png">
