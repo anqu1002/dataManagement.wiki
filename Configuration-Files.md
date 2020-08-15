@@ -1,6 +1,6 @@
 <h2>Demographic File</h2>
 
-<p>Below is an example screenshot of the demographic file:</p>
+<p>Below is an example of the demographic file:</p>
 <img src="https://user-images.githubusercontent.com/21129893/90301332-3a5a0100-de6d-11ea-8582-b1ec5d1ef011.png">
 
 &nbsp;
@@ -21,13 +21,13 @@
 
 &nbsp;
 <h2>Lookup Table</h2>
-<p>Below is an example screenshot of the lookup table:</p>
+<p>Below is an example of the lookup table:</p>
 <img src="https://user-images.githubusercontent.com/21129893/90303116-611e3480-de79-11ea-96af-6eff6b4df4a0.png">
 <p>where:</p>
 <ul>
 <li>The first column denotes the nda defined element names. You can find the detailed information of how to decide the nda defined elements in the Decide the NDA data dictionary structure, <a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a>. The lookup table is created based on both the Definitions and the template file.</li>
 <li>The second column denotes the required condition, which is defined by the nda element, scan_type. Here are some examples of the nda scan_type value range: fMRI; MR structural (MPRAGE); MR structural (T1); MR structural (T2); MR structural (FLASH); MR structural (MP2RAGE); MR structural (TSE); MR structural (T1, T2).</li>
-<li>The third column denotes the matched_elements and the forth column denotes the finding_source file. The abbreviations in the fourth column are fix placeholders, which cannot be modified. For example, the nda element, <samp>subjectkey</samp>, can be found in the demographic file by the keyword <samp>GUID</samp>. </li>
+<li>The third column denotes the matched_elements and the forth column denotes the finding_source files. The abbreviations in the fourth column are fix placeholders, which cannot be modified. For example, the nda element, <samp>subjectkey</samp>, can be found in the demographic file by the keyword <samp>GUID</samp>. the nda element, <samp>image_modality</samp>, can be found in the image-corresponding json file by the keyword Modality. The matched_element can be NULL if the finding_source is appx.</li>
 <li>The fifth column denotes the required data type for that element.</li>
 </ul>
 
@@ -37,3 +37,8 @@
 <li>The blue texts are the annotations of the lookup table contents, they should not be included into the lookup table.</li>
 <li>In the lookup table, we use <samp>---</samp> as the deliminator, which is not replaceable. </li>
 </ul>
+
+
+<h2>Appendix</h2>
+<p>Below is an example of the appendix:</p>
+<img src="https://user-images.githubusercontent.com/21129893/90304328-8a908d80-de84-11ea-8195-248298b34cf8.png">
