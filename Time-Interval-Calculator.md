@@ -12,7 +12,7 @@
 <p>To use this function, first of all, open a terminal and go to the <samp>bisweb/biswebpython</samp> directory.</p>
 <p>Next, run the command line below:</p>
 <code>
-python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed enddate -oupk output_string -elog error_log -o output_demographics -id "month"
+python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed enddate -oupk output_string -elog error_log.txt -o output_demographics.txt -id "month"
 </code>
 
 &nbsp;
