@@ -24,7 +24,8 @@
 <img src="https://user-images.githubusercontent.com/21129893/90303116-611e3480-de79-11ea-96af-6eff6b4df4a0.png">
 <p>where:</p>
 <ul>
-<li>The first column denotes the nda defined element names. You can find the detailed information of how to decide the nda defined elements in Decide the NDA data dictionary structure, <a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a>.</li>
+<li>The first column denotes the nda defined element names. You can find the detailed information of how to decide the nda defined elements in the Decide the NDA data dictionary structure, <a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a>.</li>
+<li>The second column denotes the required condition, which is defined by the nda element, scan_type. Here are some examples of the nda scan_type value range: fMRI; MR structural (MPRAGE); MR structural (T1); MR structural (T2); MR structural (FLASH); MR structural (MP2RAGE); MR structural (TSE); MR structural (T1, T2).</li>
 </ul>
 
 <p><b>Note that:</b></p>
