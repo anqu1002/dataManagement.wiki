@@ -42,3 +42,10 @@
 <h2>Appendix</h2>
 <p>Below is an example of the appendix:</p>
 <img src="https://user-images.githubusercontent.com/21129893/90304328-8a908d80-de84-11ea-8195-248298b34cf8.png">
+<p>where:</p>
+<ul>
+<li>The texts highlighted by the pink rounded rectangular is a fixed placeholder, which cannot be modified.</li>
+<li>The first column is the nda elements and the subsequent columns are its values.</li>
+<li>The rows after the keyword <samp>Constant</samp> define the constant values. For example, the values of the nda element, <samp>scan_object</samp> for all the images are always Live. The values of the nda element, <samp>image_orientation</samp> are Sagittal for all the <samp>T1w</samp> and <samp>T2w</samp> images and axial for <samp>FLASH</samp> and <samp>bold</samp> images. <samp>T1w</samp>, <samp>T2w</samp>, <samp>FLASH</samp> and <samp>bold</samp> are the identifiable strings in the filenames.</li>
+<li>The rows after the keyword <samp>Variable</samp> define the fixed parameters in the NDA Element Generator, which should not be touched.</li>
+</ul>
