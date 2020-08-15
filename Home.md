@@ -1,4 +1,4 @@
-<p>Welcome to the dataManagement wiki!</p>
+<h4>Welcome to the dataManagement wiki!</h4>
 
 <p>The source code can be found in <a href="https://github.com/bioimagesuiteweb/bisweb">BioImage Suite Web</a>, under biswebpython.</p>
 
