@@ -2,8 +2,8 @@
 
 <p>Contents</p>
 <ul>
-<li><a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a><li>
-<li><a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a><li>
-<li><a href="https://github.com/anqu1002/dataManagement/wiki/Time-Interval-Calculator">Time Interval Calculator</a><li>
-<li><a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a><li>
+<li><a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a></li>
+<li><a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a></li>
+<li><a href="https://github.com/anqu1002/dataManagement/wiki/Time-Interval-Calculator">Time Interval Calculator</a></li>
+<li><a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a></li>
 </ul>
