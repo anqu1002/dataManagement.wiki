@@ -16,6 +16,7 @@
 <ul>
 <li>To use BIDS Rename Function, <samp>subj</samp>, <samp>taskIntpn</samp> and <samp>taskOrder</samp> are necessarily required. The total number of the <samp>taskOrder</samp> should be consistent with the total number of fMRI images for every subject. If there is any number, e.g., number 7, exceeds the maximum index number of the existed tasks, e.g., task <samp>SST</samp>-index number 6, then the BIDS Rename Function will remove the corresponding image and json files. The subjectIDs in the <samp>subj</samp> column should be consistent with the subjectIDs in your original data structure. You can find the detailed data structure information in Prerequisite, <a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a></li>
 <li>To use NDA Element Genarator, please make sure that all the keywords are consistent with the matched elements in your lookup table. In addition, the subjectIDs in the <samp>subj</samp> column should be consistent with the subjectIDs in your original data structure. You can find the detailed data structure information in Prerequisite, <a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a>. </li>
+<li>In the demographic file, we use <samp>---</samp> as the deliminator, which is not replaceable. </li>
 </ul>
 
 &nbsp;
@@ -24,9 +25,15 @@
 <img src="https://user-images.githubusercontent.com/21129893/90303116-611e3480-de79-11ea-96af-6eff6b4df4a0.png">
 <p>where:</p>
 <ul>
-<li>The first column denotes the nda defined element names. You can find the detailed information of how to decide the nda defined elements in the Decide the NDA data dictionary structure, <a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a>.</li>
+<li>The first column denotes the nda defined element names. You can find the detailed information of how to decide the nda defined elements in the Decide the NDA data dictionary structure, <a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a>. The lookup table is created based on both the Definitions and the template file.</li>
 <li>The second column denotes the required condition, which is defined by the nda element, scan_type. Here are some examples of the nda scan_type value range: fMRI; MR structural (MPRAGE); MR structural (T1); MR structural (T2); MR structural (FLASH); MR structural (MP2RAGE); MR structural (TSE); MR structural (T1, T2).</li>
+<li>The third column denotes the matched_elements and the forth column denotes the finding_source file. The abbreviations in the fourth column are fix placeholders, which cannot be modified. For example, the nda element, <samp>subjectkey</samp>, can be found in the demographic file by the keyword <samp>GUID</samp>. </li>
+<li>The fifth column denotes the required data type for that element.</li>
 </ul>
 
 <p><b>Note that:</b></p>
-<p>The blue texts are the annotations of the lookup table contents, they should not be included into the lookup table.</p>
+<ul>
+<li>The row with the demographics-search-key, <samp>*&demogr</samp> <b>MUST</b> be placed in the first row. The demographics-search-key is necessarily required. </li>
+<li>The blue texts are the annotations of the lookup table contents, they should not be included into the lookup table.</li>
+<li>In the lookup table, we use <samp>---</samp> as the deliminator, which is not replaceable. </li>
+</ul>
