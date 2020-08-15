@@ -6,6 +6,6 @@
 &nbsp;
 <p>where: </p> 
 <ul>
-<li>the first line denotes the defined tasks of your fMRI images. The </li>
+<li>the first line denotes the defined tasks of your fMRI images. The <samp>taskIntpn</samp> is a fixed placeholder, which cannot be modified. The task names should be written after it. </li>
 <li>the second line denotes </li>
 </ul>
