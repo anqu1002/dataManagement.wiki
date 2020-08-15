@@ -20,7 +20,7 @@
 
 &nbsp;
 <p><b>Note that:</b></p>
-<p>The current NDA Element Generator has only been tested on the image03 data dictionary strucure. If you want to apply it on any other data dictionary structures, please use with caution as it has not been extensively tested. </p>
+<p>The current NDA Element Generator has only been tested on the image03 data dictionary strucure. If you want to apply it on any other nda data dictionary structures, please use with caution as it has not been extensively tested. </p>
 
 
 
