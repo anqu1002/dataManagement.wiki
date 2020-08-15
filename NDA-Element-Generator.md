@@ -14,7 +14,7 @@
 <p>Go to the <a href="https://nda.nih.gov/data_dictionary.html">NDA data dictionary structure</a> website and find the proper data dictinary structure for you data submission. If you are not sure about that, please contact the <a href="mailto:ndahelp@mail.nih.gov">NDA Help Desk</a> experts for assistance.</p>
 
 <p>Once you figure out which data dictionary should be used for the data submission, click into that page and download its Definition and Submission Template. </p>
-<p>Below is an example picture of one of the data dictionary structures, image03. You can find its Definition and Submission Template in the red rounded rectangle. </p>
+<p>Below is an example of one of the data dictionary structures, image03. You can find its Definition and Submission Template in the red rounded rectangle. </p>
 
 <img src="https://user-images.githubusercontent.com/21129893/90281075-fbf71e80-de39-11ea-986c-126600dd0296.png" width="1000" height="417" />
 
@@ -34,7 +34,8 @@
 <li>Configuration file: demographic File</li>
 <li>BIDS format dataset</li>
 </ul>
-<p>For the configuration files, please find the detailed information in ...</p>
+<p>For the configuration files, please find the detailed information in <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>.</p>
+<p>If you want to organize your dataset into BIDS format dataset, please find the detailed information in <a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a>.</p>
 
 &nbsp;
 <h4>3. Run bisweb ndaElementGenerator function</h4>
@@ -58,4 +59,4 @@ python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lo
 <h4>4. Fix all the warnings and errors and get your result</h4>
 <p>After successfully run the ndaElementsGenerator function, you will get two output files. One is an error message file and another is the output file you want.</p>
 <p>Sometimes, although the function can successfully run, there are still some elements which are not able to write into the output file for some reasons. The error message file records all these types of failures. Please carefully check all the warnings and errors in the error message file and try to eliminate all of them unless you are 100% sure that some of the warnings are okay. </p>
-<p>The last step is to carefully check the output file in order to make sure all the contents and their formats are exactly correct.</p>
+<p>The last step is to carefully check the output file in order to make sure all the contents and their formats are correct.</p>
