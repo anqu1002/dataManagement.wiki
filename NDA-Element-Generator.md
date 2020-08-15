@@ -18,8 +18,9 @@
 
 <img src="https://user-images.githubusercontent.com/21129893/90281075-fbf71e80-de39-11ea-986c-126600dd0296.png" width="1000" height="417" />
 
+&nbsp;
 <p><b>Note that:</b></p>
-<p>The current NDA Element Generator has only been tested on the image03 data dictionary strucure. If you want to apply it on any other data dictionary structures that are similar to image03, please use with caution. </p>
+<p>The current NDA Element Generator has only been tested on the image03 data dictionary strucure. If you want to apply it on any other data dictionary structures, please use with caution as it has not been extensively tested. </p>
 
 
 
