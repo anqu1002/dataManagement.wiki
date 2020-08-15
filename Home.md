@@ -1,6 +1,6 @@
 <p>Welcome to the dataManagement wiki!</p>
 
-<p>Contents</p>
+<h2>Contents</h2>
 <ul>
 <li><a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a></li>
 <li><a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a></li>
