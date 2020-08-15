@@ -16,12 +16,28 @@
 </ul>
 
 &nbsp;
-<h4>Run the function</h4>
+<h4>Run the BIDS Rename Function</h4>
 <p>Before using this function, please make sure that your computer has installed <a href="https://github.com/bioimagesuiteweb/bisweb">BioImage Suite Web</a> library and configured its running environment. </p>
 
-<p>Next run the command line below:</p>
+<p>Next, run the command line below:</p>
 <code>
-python3 biswebpy.py bidsRename -dgr /path/to/demographics --bidspath /path/to/dataset -elog error_log -log log_file -o output_command_file
+python3 biswebpy.py bidsRename -dgr /path/to/demographics --bidspath /path/to/dataset -elog /path/to/error_log.txt -log /path/to/log_file.txt -o /path/to/output_command_file.txt
 </code>
 
-<p>where the <code>--bidspath</code> specifies the path to the dataset you want to rename into bids format. <code>-dgr</code> specifies the demographic file that contains the task order information for renaming the fMRI images with tasks. <code>-elog</code> flag denotes the output error log file, which contains all the warning/error messages during the function running. <code>-log</code> flag denotes the output log file, which records if the rename operation of each subject is completed.  <code>-o</code> flag denotes the output command file.  <code></code></p>
+<p>where the <code>--bidspath</code> specifies the path to the dataset you want to rename into bids format. <code>-dgr</code> specifies the demographic file that contains the task order information for renaming the fMRI images with tasks. For detailed information of it, please check the webpage ???. <code>-elog</code> flag denotes the output error log file, which contains all the warning/error messages during the function running. <code>-log</code> flag denotes the output log file, which records if the rename operation of each subject is completed.  <code>-o</code> flag denotes the output command file.  <code></code></p>
+
+
+&nbsp;
+<h4>Debug</h4>
+<p>After successfully running the BIDS Rename Function, you will get two output log files, error log file and log file. Please carefully read every warning/error messages in the error log and try to eliminate all of them. You can also check the log file to find which subjects are ready to go and which are not. </p>
+
+&nbsp;
+<h4>Rename Your Data Structure</h4>
+<p>After eliminating all the errors/warnings, now you can move to the final step, check the command file and rename your data structure.</p>
+<p>The command file contains all the commands that will be used to rename your data structure. Please carefully check it to make sure everything is correct, otherwise your dataset is possibly to be renamed wrong.</p>
+<p>Finally, you can run the command file:</p>
+<code>
+sh /path/to/output_command_file.txt
+</code>
+
+<p>You will get your BIDS format data then!</p>
