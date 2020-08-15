@@ -1,4 +1,4 @@
-<p>The Time Interval Calculator is used to assistant calculating the age information of your demographic file???.</p>
+<p>The Time Interval Calculator is used to assistant calculating the age information of your demographic file, <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>.</p>
 
 <p>Currently, the Time Interval Calculator provides functions to calculate three types of age:</p>
 <ul>
@@ -21,7 +21,7 @@ python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed en
 &nbsp;
 <p>Below is an example screenshot of the input demographic file.</p>
 <img src="https://user-images.githubusercontent.com/21129893/90294164-c95a1f80-de53-11ea-9ee2-d19a0b4710b4.png" width = "600" height = "180">
-<p>For the format of the demographic file, please find the detailed information in ???</p>
+<p>For the format of the demographic file, please find the detailed information in demographic file, <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a></p>
 <p>In the picture, the second line denotes the keywords and the lines after it denote the demographics of the subjects. To use this function, two columns are required at least. One is the column indicates the start date (see data labeled in the yellow rounded rectangular) and anther is the column indicates the end date (see data labeled in the green rounded rectangular). Other columns which are non-relevant to this function are okay to keep and will not be overrode, e.g., GUID, subj and sex in the picture. </p>
 
 <p>This function will not operate directly on your original demographic file.It will save the output file with the filename and the output path you specified. The age information will be saved into the column with the keyword you specified in the command line. If the keyword of the output age is already exist, that column will be overrode in the output result.</p>
