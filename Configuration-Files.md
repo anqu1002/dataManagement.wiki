@@ -33,7 +33,7 @@
 
 <p><b>Note that:</b></p>
 <ul>
-<li>The row with the demographics-search-key, <samp>*&demogr</samp> <b>MUST</b> be placed in the first row. The demographics-search-key is necessarily required. </li>
+<li>The row with the demographics-search-key, <samp>*&demogr</samp> <b>MUST</b> be placed in the first row. The demographics-search-key is necessarily required if you will use a demographic file to assistant with your file generation. </li>
 <li>The blue texts are the annotations of the lookup table contents, they should not be included into the lookup table.</li>
 <li>In the lookup table, we use <samp>---</samp> as the deliminator, which is not replaceable. </li>
 </ul>
