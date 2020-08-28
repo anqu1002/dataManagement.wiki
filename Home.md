@@ -4,7 +4,7 @@
 
 <h2>Contents</h2>
 <ul>
-<p>NDA Data Sharing Tools</p>
+<h4>NDA Data Sharing Tools</h4>
 <ul>
 <li><a href="https://github.com/anqu1002/dataManagement/wiki/BIDS-Rename-Function">BIDS Rename Function</a></li>
 <li><a href="https://github.com/anqu1002/dataManagement/wiki/NDA-Element-Generator">NDA Element Generator</a></li>
