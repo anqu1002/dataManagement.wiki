@@ -20,19 +20,20 @@
 
 <li>The original filenames <b>MUST</b> contain the information of run number, e.g., *_run-12_*. In addition, the original filenames should also contain strings to identify the scan type of this image. For example, the filenames of T1w images in your data structure should contain either <samp>mprage</samp> or <samp>T1w</samp>. The filenames of T2w images in your data structure should contain either <samp>space</samp> or <samp>T2w</samp>. the filenames of FLASH images in your data structure should contain <samp>flash</samp>.</li>
 
-<li>As there is no common standard to define what a bad-run is, our function is not able to filter the bad-runs automatically and we recommend users to manually check the dataset before usage.</li>
+<li>As there is no common standard to define what a bad-run is, our function is not able to filter the bad-runs automatically and we highly recommend users to manually check your dataset before usage. More importantly, the bad runs in <samp>func/</samp> folder must be removed and the number of fMRI images should be consistent with the number of its task order in your demographic file.</li>
 </ul>
 
 &nbsp;
 <h4>Run the BIDS Rename Function</h4>
 <p>Before using this function, please make sure that your computer has installed <a href="https://github.com/bioimagesuiteweb/bisweb">BioImage Suite Web</a> library and configured its running environment. </p>
 
-<p>Next, run the command line below:</p>
+<p>First, go to the <samp>biswebpython</samp> folder. Next, run the command line below:</p>
 <code>
-python3 biswebpy.py bidsRename -dgr /path/to/demographics --bidspath /path/to/dataset -elog /path/to/error_log.txt -log /path/to/log_file.txt -o /path/to/output_command_file.txt
+python3 biswebpy.py bidsRename -i /path/to/your/dataset/ -dgr /path/to/demographic/file/ -o /output/path/
 </code>
+<p>where the <code>-i</code> specifies the path of your dataset. <code>-dgr</code> specifies the demographic file with task order information, which is used to add the missing task name information of your fMRI images. For detailed information of the demographic file, please check the Demographic File, <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>. <code>-o</code> flag specifies where to put your output files. This flag is optional, the outputs will be automatically saved to the parent folder of your input dataset if not specified. </p>. 
 
-<p>where the <code>--bidspath</code> specifies the path to the dataset you want to rename into bids format. <code>-dgr</code> specifies the demographic file that contains the task order information for renaming the fMRI images with tasks. For detailed information of it, please check the Demographic File, <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>. <code>-elog</code> flag denotes the output error log file, which contains all the warning/error messages during the function running. <code>-log</code> flag denotes the output log file, which records if the rename operation of each subject is completed.  <code>-o</code> flag denotes the output command file.  <code></code></p>
+<p>The command line above is for debugging mode, the function will only read files in your dataset and then generate 3 debugging files, checklist.txt, errors.txt and log.txt, in the output folder. The checklist.txt contains the information of how this function rename your dataset by  </p>
 
 
 &nbsp;
