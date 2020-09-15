@@ -12,11 +12,11 @@
 <p>To use this function, first of all, open a terminal and go to the <samp>bisweb/biswebpython</samp> directory.</p>
 <p>Next, run the command line below:</p>
 <code>
-python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed enddate -oupk output_string -elog error_log.txt -o output_demographics.txt -id "month"
+python3 biswebpy.py timeInterval -dgr /path/to/demographics -sd startdate -ed enddate -oupk output_key -id "month" -o path/to/output
 </code>
 
 &nbsp;
-<p>where the <code>-dgr</code> flag denotes the input demographic file. <code>-sd</code>flag denotes the keyword of the start date. <code>-ed</code> flag denotes the keyword of the end date. <code>-oup</code> flag denotes the keyword of the output age. <code>-elog</code> flag denotes the output error log file, which contains all the warning/error messages during the function running. <code>-o</code> flag denotes the output result, which is organized in the same format as the input demographic file. You also need to specify the identifier flag<code>-d</code> to indicate which type of age you want to calculate.</p>
+<p>where the <code>-dgr</code> flag specifies the input demographic file. <code>-sd</code>flag specifies the keyword of the start date. <code>-ed</code> flag specifies the keyword of the end date. <code>-oupk</code> flag specifies the keyword of the output age. <code>-o</code> flag specifies the output directory. This flag is optional, the outputs will be automatically saved to the same folder of your input demographic file if not specified. There will be 2 files in the output directory, the updated demographic file and errors.txt. The new demographic file is organized into the same format as the input demographic file. And the errors.txt contains all the failed conditions during this procedure. You will also need to specify the identifier flag<code>-id</code> to indicate which type of age you want to calculate, such as day, month and year.</p>
 
 &nbsp;
 <p>Below is an example screenshot of the input demographic file.</p>
