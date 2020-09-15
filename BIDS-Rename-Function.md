@@ -8,14 +8,19 @@
 
 <p>where the blue indicates the necessarily required elements in your date structure. Currently our function is only able to deal with the anatomical and functional MR images and their metadata files, such as .json file and .tsv file, therefore at least one of the <samp>anat</samp> folder and <samp>func</samp> folder should be contained in your data structure. The data in other folders, such as  <samp>code</samp>,  <samp>dwi</samp> and so on, will not be processed. In either <samp>anat</samp> folder or <samp>func</samp> folder, only the NIFTI images are necessarily required. </p>
 
+
+
+
+
 <p><b>Note that:</b> </p> 
 <ul>
-<li><samp>ses-</samp> subfolders are optional. If your data structure doesn't contain that folder, the final filename will not contain the <samp>ses</samp> information. </li>
+<li>sub-folders, <samp>ses-</samp>, are optional. If the <samp>ses-</samp> sub-folder is not specified in your data structure, our function can still understand your data structure but the new filenames will not contain any information of <samp>ses</samp> section. </li>
 
-<li>Although the <samp>.json</samp> files are optional in either <samp>anat</samp> folder and <samp>func</samp> folder, you will still need to contain them in any of the upper folders, e.g., <samp>my_dataset</samp>, <samp>sub-*</samp> and <samp>ses-*</samp>, by following the bids data strucutre requirement, if they are not contained in either <samp>anat</samp> folder and <samp>func</samp> folder.</li>
+<li>Although the <samp>.json</samp> files are optional in either <samp>anat</samp> folder and <samp>func</samp> folder, we still recommend you to keep them with your NIFTI images in the data structure. Otherwise, you will need to manually add them in any upper level of the parent folders, e.g., <samp>my_dataset/</samp>, <samp>sub-*/</samp> and <samp>ses-*/</samp>, by following the requirement of bids data structure.</li>
 
-<li>The original filenames <b>MUST</b> contain run number information, e.g., *_run-12_*. In addition, the original filenames should contain strings to identify the image type. For example, the original filenames of T1w images should contain either <samp>mprage</samp> or <samp>T1w</samp>. The original filenames of T2w images should contain either <samp>space</samp> or <samp>T2w</samp>. the original filenames of FLASH images should contain either <samp>flash</samp>. The original filenames of fMRI images should contain <samp>bold</samp>. All the identifiable strings are non case sensitive.</li>
-<li>There should be no bad runs in either <samp>anat</samp> folder or <samp>func</samp> folder. In other words, this function is not able to filter the bad-run images. If there are bad runs that you want to discard, please manually remove them out of your data structure in advance. </li>
+<li>The original filenames <b>MUST</b> contain the information of run number, e.g., *_run-12_*. In addition, the original filenames should also contain strings to identify the scan type of this image. For example, the filenames of T1w images in your data structure should contain either <samp>mprage</samp> or <samp>T1w</samp>. The filenames of T2w images in your data structure should contain either <samp>space</samp> or <samp>T2w</samp>. the filenames of FLASH images in your data structure should contain <samp>flash</samp>.</li>
+
+<li>As there is no common standard to define what a bad-run is, our function is not able to filter the bad-runs automatically and we recommend users to manually check the dataset before usage.</li>
 </ul>
 
 &nbsp;
