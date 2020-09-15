@@ -1,12 +1,12 @@
-<p>The BIDS Rename Function is used to rename all the files into BIDS format.</p>
+<p>The BIDS Rename Function is used to rename your dataset into BIDS format.</p>
 
 <h4>Prerequisite<h4>
-<p>This function is usually implemented after another biswebnode function, dicomconversion, with the bids option on. </p>
+<p>This function should be implemented after another biswebnode function, dicomconversion, with the bids option on. </p>
 <p>If you didn't use the bisweb function aforementioned, please make sure your dataset is organized into a data structure shown below:</p>
 
-<img src="https://user-images.githubusercontent.com/21129893/90298583-ce719b80-de60-11ea-9a7f-b638ebba9751.png" width = "200" height = "500">
+<img src="https://user-images.githubusercontent.com/21129893/93230727-fb59ec80-f745-11ea-82d0-3166b48cb220.png" width = "220" height = "450">
 
-<p>where the blue and the green indicate the required folders in your date structure. At least one of the <samp>anat</samp> folder and <samp>func</samp> folder should be contained in your structure. The BIDS Rename Function can only process data in the <samp>anat</samp> folder and <samp>func</samp> folder currently, so the data in other folders with the black names will not be processed. In either <samp>anat</samp> folder or <samp>func</samp> folder, only the NIFTI files are necessarily required. </p>
+<p>where the blue indicates the necessarily required elements in your date structure. Currently our function is only able to deal with the anatomical and functional MR images and their metadata files, such as .json file and .tsv file, therefore at least one of the <samp>anat</samp> folder and <samp>func</samp> folder should be contained in your data structure. The data in other folders, such as  <samp>code</samp>,  <samp>dwi</samp> and so on, will not be processed. In either <samp>anat</samp> folder or <samp>func</samp> folder, only the NIFTI images are necessarily required. </p>
 
 <p><b>Note that:</b> </p> 
 <ul>
