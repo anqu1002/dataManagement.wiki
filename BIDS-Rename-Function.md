@@ -1,6 +1,6 @@
 <p>The BIDS Rename Function is used to rename your dataset into BIDS format.</p>
 
-<h4>Prerequisite<h4>
+<h2>Prerequisite<h2>
 <p>This function should be implemented after another biswebnode function, dicomconversion, with the bids option on. </p>
 <p>If you didn't use the bisweb function aforementioned, please make sure your dataset is organized into a data structure shown below:</p>
 
@@ -24,7 +24,7 @@
 </ul>
 
 &nbsp;
-<h4>Run the BIDS Rename Function</h4>
+<h2>Run the BIDS Rename Function</h2>
 <p>Before using this function, please make sure that your computer has installed <a href="https://github.com/bioimagesuiteweb/bisweb">BioImage Suite Web</a> library and configured its running environment. </p>
 
 <p>First, go to the <samp>biswebpython</samp> folder. Next, run the command line below:</p>
@@ -33,11 +33,14 @@ python3 biswebpy.py bidsRename -i /path/to/your/dataset/ -dgr /path/to/demograph
 </code>
 <p>where the <code>-i</code> specifies the path of your dataset. <code>-dgr</code> specifies the demographic file with task order information, which is used to add the missing task name information of your fMRI images. For detailed information of the demographic file, please check the Demographic File, <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>. <code>-o</code> flag specifies where to put your output files. This flag is optional, the outputs will be automatically saved to the parent folder of your input dataset if not specified. </p>. 
 
-<p>The command line above is for debugging mode, the function will only read files in your dataset and then generate 3 debugging files, checklist.txt, errors.txt and log.txt, in the output folder. The checklist.txt contains the information of how this function rename your dataset by  </p>
-
-
 &nbsp;
 <h4>Debug</h4>
+<p>The command line above is for debugging mode, the function will only read files in your dataset and then generate 3 debugging files, checklist.txt, errors.txt and log.txt, in the output folder. The checklist.txt contains the information of how this function will rename your dataset by providing all the renaming pairs, original_filename ---> new_filename. errors.txt contains the failure information during the supposed renaming procedure. log.txt records which folders will complete the renaming procedure with your dataset.</p>
+
+<p>Please carefully check all the debugging files in the output folder, eliminate all the warnings and errors in the errors.txt and make sure the status of all the files in the log.txt is complete.</p>
+
+
+
 <p>After successfully running the BIDS Rename Function, you will get two output log files, error log file and log file. Please carefully read every warning/error messages in the error log and try to eliminate all of them. You can also check the log file to find which subjects are ready to go and which are not. </p>
 
 &nbsp;
