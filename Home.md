@@ -16,5 +16,5 @@
 <li><a href="https://github.com/anqu1002/dataManagement/wiki/Dicom2Nifti-Conversion">Dicom2nifti Conversion</a></li>
 </ul>
 <h4>Data Augmentation Tools<h4>
-<li>Please check the data augmentation code under code tab.</li>
+<p>Please check the data augmentation code under the Code tab.</p>
 </ul>
