@@ -49,15 +49,11 @@ python3 biswebpy.py bidsRename -i /path/to/your/dataset/ -dgr /path/to/demograph
 
 &nbsp;
 <h4>Rename Your Data Structure</h4>
-<p>When you finish debugging and make sure everything is correct, you can move to the final step, rename your dataset. During the rename procedure, our function will use hard links to rename your dataset and save the bids dataset in the output folder, which means the whole renaming procedure will not consume extra space in your computer. The linked files will be still able to find the correct files even if you rename your original files in the future. But, if you perform any operation on the file content such as modifying headers of NIFTI image or deleting any elements in your json files, the linked BIDS dataset will be operated in the same way.</p>
+<p>When you finish debugging and make sure everything is correct, you can move to the final step, rename your dataset. During the rename procedure, our function will use hard links to rename the files in your dataset and save the bids dataset in the output folder, which means it will not consume extra space in your computer. The linked files can still find the correct files even if you rename your original files in the future. But, if you perform any operations on the file content such as modifying headers of NIFTI image or deleting any elements in your json files, the linked BIDS dataset will be operated in the same way.</p>
 
-
-
-<p>After eliminating all the errors/warnings, now you can move to the final step, check the command file and rename your data structure.</p>
-<p>The command file contains all the commands that will be used to rename your data structure. Please carefully check it to make sure everything is correct, otherwise your dataset is possibly to be renamed wrong.</p>
-<p>Finally, you can run the command file:</p>
+<p>The command line for executing the rename procedure is as below:</p> 
 <code>
-sh /path/to/output_command_file.txt
+python3 biswebpy.py bidsRename -i /path/to/your/dataset/ -dgr /path/to/demographic/file/ -exe True -o /output/path/
 </code>
 
-<p>You will get your BIDS format data then!</p>
+<p>Again, <code>-o</code> flag is optional. Now you can find your BIDS format dataset in the output folder!</p>
