@@ -13,4 +13,4 @@ python3 biswebpy.py dicom2nii -dp /path/to/dicom/dicoms_in_BIDS_format/ -np /pat
 
 <p>where <code>-dp</code> specifies the directory where your dicom files are and <code>-np</code> specifies the output directory that you want to put your nifti files. </p>
 
-<p>Please test a small amount of dataset before usage.</p>
+<p>Please test a small amount of dataset before usage to make sure everything works correct.</p>
