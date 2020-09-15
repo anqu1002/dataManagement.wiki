@@ -1,6 +1,7 @@
 <p>The BIDS Rename Function is used to rename your dataset into BIDS format.</p>
-&nbsp;
+
 <h2>Prerequisite<h2>
+
 <p>This function should be implemented after another biswebnode function, dicomconversion, with the bids option on. </p>
 <p>If you didn't use the bisweb function aforementioned, please make sure your dataset is organized into a data structure shown below:</p>
 
@@ -46,11 +47,12 @@ python3 biswebpy.py bidsRename -i /path/to/your/dataset/ -dgr /path/to/demograph
 <p>Please carefully check all the debugging files in the output folder, eliminate all the warnings and errors in the errors.txt and make sure the status of all the files in the log.txt is complete.</p>
 
 
-
-<p>After successfully running the BIDS Rename Function, you will get two output log files, error log file and log file. Please carefully read every warning/error messages in the error log and try to eliminate all of them. You can also check the log file to find which subjects are ready to go and which are not. </p>
-
 &nbsp;
 <h4>Rename Your Data Structure</h4>
+<p>When you finish debugging and make sure everything is correct, you can move to the final step, rename your dataset. During the rename procedure, our function will use hard links to rename your dataset and save the bids dataset in the output folder, which means the whole renaming procedure will not consume extra space in your computer. The linked files will be still able to find the correct files even if you rename your original files in the future. But, if you perform any operation on the file content such as modifying headers of NIFTI image or deleting any elements in your json files, the linked BIDS dataset will be operated in the same way.</p>
+
+
+
 <p>After eliminating all the errors/warnings, now you can move to the final step, check the command file and rename your data structure.</p>
 <p>The command file contains all the commands that will be used to rename your data structure. Please carefully check it to make sure everything is correct, otherwise your dataset is possibly to be renamed wrong.</p>
 <p>Finally, you can run the command file:</p>
