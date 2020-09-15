@@ -47,21 +47,17 @@ python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lo
 </code>
 
 &nbsp;
-<p>where <code>-bp</code> flag specifies the path of the dataset where all the files are organized into BIDS format. <code>-tpl</code>, <code>-lut</code>, <code>-appx</code> and <code>-dgr</code> are the configuration files. You can find detailed information in <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>. <code>-o</code> flag specifies the output directory. This flag is optional, the outputs will be automatically saved to the parent folder of your input BIDS dataset if not specified. In the output directory, you can find 3 files, the data dictionary file, errors.txt and the checklist.txt. The data dictionary file is organized into the same format as the input NDA template file, <code>-tpl</code>. The errors.txt contains all the failed conditions during the procedure. The checklist.txt contains the information of which json file the function will use to write elements' values for every image. Especially, the checklist.txt should be carefully checked if the json files in the top levels in your NIDS dataset.</p>
-
-
-<code>-elog</code> flag denotes the output error log file, which contains the warning/error messages during the function running.
+<p>where <code>-bp</code> flag specifies the path of the dataset where all the files are organized into BIDS format. <code>-tpl</code>, <code>-lut</code>, <code>-appx</code> and <code>-dgr</code> are the configuration files. You can find detailed information in <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>. <code>-o</code> flag specifies the output directory. This flag is optional, the outputs will be automatically saved to the parent folder of your input BIDS dataset if not specified. In the output directory, you can find 3 files, the data dictionary file, errors.txt and the checklist.txt. The data dictionary file is organized into the same format as your input NDA template file, <code>-tpl</code>. The errors.txt contains all the failed conditions during the procedure. The checklist.txt contains the information of which json file the function will use to write elements' values for every image. Especially, the checklist.txt should be carefully checked if the json files are put in the top levels in your NIDS dataset.</p>
 
 
 
-<p> <b>NOTE</b> that the input dataset <b>MUST</b> be organized into BIDS format. And currently this function can only work with NIFTI images. </p>
+<p> <b>NOTE that</b> currently this function can only work with NIFTI images. </p>
 
-<p>If you are able to invoke the function successfully, congratulations and you are very close to seeing the light at the end of the tunnel! Move to the next step and you can get your result soon!</p>
-<p>If, unfortunately, the function failed, please carefully read the error message on your terminal and debug. Most of the time, a small spelling error / an unexpected space in your configuration files can result in the failure. Please double check your files and make sure everything is correct. </p>
-<p>You are also very welcomed to report issues of this repository. You can help improve this function by reporting issues in the Issue Tracker(under repository name). </p>
+<p>If you are able to invoke the function successfully, congratulations! You are very close to seeing the light at the end of the tunnel! Move to the next step and you can get your result soon!</p>
+<p>If, unfortunately, the function failed, please carefully read the error message on your terminal and debug. Most of the time, a small spelling error / an unexpected space in your configuration files can result in the failure. Please double check if the format of your configuration files meets the requirement in the configuration file page. </p>
+<p>You are also very welcomed to report relevant issues of this repository. You can help us improve this function by reporting issues in the Issue Tracker(under repository name). </p>
 
 &nbsp;
 <h4>4. Fix all the warnings and errors and get your result</h4>
-<p>After successfully run the ndaElementsGenerator function, you will get two output files. One is an error message file and another is the output file you want.</p>
-<p>Sometimes, although the function can successfully run, there are still some elements which are not able to write into the output file for some reasons. The error message file records all these types of failures. Please carefully check all the warnings and errors in the error message file and try to eliminate all of them unless you are 100% sure that some of the warnings are okay. </p>
-<p>The last step is to carefully check the output file in order to make sure all the contents and their formats are correct.</p>
+<p>Most of the time, although the function can successfully run, there are still some elements which are not able to be correctly written into the output file for some reasons. The error message file records all these types of failures. Please carefully check all the warnings and errors in the error message file and try to eliminate all of them (unless you are 100% sure that some of the warnings are okay). </p>
+<p>The last step is to carefully check the output data structure dictionary file in order to make sure all the contents and their formats are correct.</p>
