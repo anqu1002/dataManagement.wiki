@@ -43,13 +43,18 @@
 <p>After everything is well configured, open a terminal and go to the <samp>bisweb/biswebpython</samp> directory.</p>
 <p>Next, run the command line below:</p>
 <code>
-python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lookUpTable -appx /path/to/appendix -demogr /path/to/demographics --bidspath /path/to/bidsDataset -elog output_errorlog.txt -o output_file.txt
+python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lookUpTable -appx /path/to/appendix -demogr /path/to/demographics -bp /path/to/bidsDataset -o /path/to/output/directory
 </code>
 
 &nbsp;
-<p>where <code>--bidspath</code> flag specifies the path of the dataset whose data needs to be collected and written into the template file. <code>-elog</code> flag denotes the output error log file, which contains the warning/error messages during the function running. <code>-o</code> flag denotes the output result, which is organized in the same format as the input template file. </p>
+<p>where <code>-bp</code> flag specifies the path of the dataset where all the files are organized into BIDS format. <code>-tpl</code>, <code>-lut</code>, <code>-appx</code> and <code>-dgr</code> are the configuration files. You can find detailed information in <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>. <code>-o</code> flag specifies the output directory. This flag is optional, the outputs will be automatically saved to the parent folder of your input BIDS dataset if not specified. In the output directory, you can find 3 files, the data dictionary file, errors.txt and the checklist.txt. The data dictionary file is organized into the same format as the input NDA template file, <code>-tpl</code>. The errors.txt contains all the failed conditions during the procedure. The checklist.txt contains the information of which json file the function will use to write elements' values for every image. Especially, the checklist.txt should be carefully checked if the json files in the top levels in your NIDS dataset.</p>
 
-<p> <b>NOTE</b> that the input dataset <b>MUS</b>T be organized into BIDS format. And currently this function can only work with NIFTI images. </p>
+
+<code>-elog</code> flag denotes the output error log file, which contains the warning/error messages during the function running.
+
+
+
+<p> <b>NOTE</b> that the input dataset <b>MUST</b> be organized into BIDS format. And currently this function can only work with NIFTI images. </p>
 
 <p>If you are able to invoke the function successfully, congratulations and you are very close to seeing the light at the end of the tunnel! Move to the next step and you can get your result soon!</p>
 <p>If, unfortunately, the function failed, please carefully read the error message on your terminal and debug. Most of the time, a small spelling error / an unexpected space in your configuration files can result in the failure. Please double check your files and make sure everything is correct. </p>
