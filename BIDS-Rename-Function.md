@@ -1,4 +1,6 @@
 <p>The BIDS Rename Function is used to rename your dataset into BIDS format.</p>
+<p><b>IMPORTANT:</b> </p>
+<P>If you want to share your bids dataset in the future, please make sure that all the personal identifiable information is removed. biswebpy bidsRename does not provide that function.</P>
 
 <h2>Prerequisite<h2>
 
