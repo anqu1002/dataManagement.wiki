@@ -1,5 +1,5 @@
 <p>The BIDS Rename Function is used to rename your dataset into BIDS format.</p>
-
+&nbsp;
 <h2>Prerequisite<h2>
 <p>This function should be implemented after another biswebnode function, dicomconversion, with the bids option on. </p>
 <p>If you didn't use the bisweb function aforementioned, please make sure your dataset is organized into a data structure shown below:</p>
@@ -23,6 +23,12 @@
 <li>As there is no common standard to define what a bad-run is, our function is not able to filter the bad-runs automatically and we highly recommend users to manually check your dataset before usage. More importantly, the bad runs in <samp>func/</samp> folder must be removed and the number of fMRI images should be consistent with the number of its task order in your demographic file.</li>
 </ul>
 
+
+
+
+
+
+&nbsp;
 &nbsp;
 <h2>Run the BIDS Rename Function</h2>
 <p>Before using this function, please make sure that your computer has installed <a href="https://github.com/bioimagesuiteweb/bisweb">BioImage Suite Web</a> library and configured its running environment. </p>
