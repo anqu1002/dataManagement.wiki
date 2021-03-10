@@ -65,5 +65,6 @@ python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lo
 <li>FIELD-OF-VIEW calculation: now this module can only handle scanners with square fields.</li>
 <li>IMAGE_FILE element: if your final data structure is like, myimagingdata/image03/sub-xxxx, please manually add a prefix image03/ to all the paths under image_file element.</li>
 <li>FLIP ANGLE element: if you prefer to set the flip angles of T2w images to NA instead of using the values that are read from json file, please manually fix them. </li>
+<li>Double check if the output values of the elements exactly match their online default range fields.</li>
 <p>  </p>
 <p>The last step is to carefully check the output data structure dictionary file in order to make sure all the contents and their formats are correct.</p>
