@@ -60,4 +60,10 @@ python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lo
 &nbsp;
 <h4>4. Fix all the warnings and errors and get your result</h4>
 <p>Most of the time, although the function can successfully run, there are still some elements which are not able to be correctly written into the output file for some reasons. The error message file records all these types of failures. Please carefully check all the warnings and errors in the error message file and try to eliminate all of them (unless you are 100% sure that some of the warnings are okay). </p>
+
+<h4><b>NOTES & MANUAL MODIFICATIONS(MUST READ!):</b></h4>
+<li>FIELD-OF-VIEW calculation: now this module can only handle scanners with square fields.</li>
+<li>IMAGE_FILE element: if your final data structure is like, myimagingdata/image03/sub-xxxx, please manually add a prefix image03/ to all the paths under image_file element.</li>
+<li>FLIP ANGLE element: if you prefer to set the flip angles of T2w images to NA instead of using the values that are read from json file, please manually fix them. </li>
+<p>  </p>
 <p>The last step is to carefully check the output data structure dictionary file in order to make sure all the contents and their formats are correct.</p>
