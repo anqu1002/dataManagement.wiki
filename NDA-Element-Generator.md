@@ -43,7 +43,7 @@
 <p>After everything is well configured, open a terminal and go to the <samp>bisweb/biswebpython</samp> directory.</p>
 <p>Next, run the command line below:</p>
 <code>
-python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lookUpTable -appx /path/to/appendix -demogr /path/to/demographics -bp /path/to/bidsDataset -o /path/to/output/directory
+python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lookUpTable -appx /path/to/appendix -dgr /path/to/demographics -bp /path/to/bidsDataset -o /path/to/output/directory
 </code>
 
 &nbsp;
