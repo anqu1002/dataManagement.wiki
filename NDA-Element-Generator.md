@@ -48,6 +48,8 @@ python3 biswebpy.py ndaElementsGenerator -tpl /path/to/template -lut /path/to/lo
 
 &nbsp;
 <p>where <code>-bp</code> flag specifies the path of the dataset where all the files are organized into BIDS format. <code>-tpl</code>, <code>-lut</code>, <code>-appx</code> and <code>-dgr</code> are the configuration files. You can find detailed information in <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>. <code>-o</code> flag specifies the output directory. This flag is optional, the outputs will be automatically saved to the parent folder of your input BIDS dataset if not specified. In the output directory, you can find 3 files, the data dictionary file, errors.txt and the checklist.txt. The data dictionary file is organized into the same format as your input NDA template file, <code>-tpl</code>. The errors.txt contains all the failed conditions during the procedure. The checklist.txt contains the information of which json file the function will use to write elements' values for every image. Especially, the checklist.txt should be carefully checked if the json files are put in the top levels in your NIDS dataset.</p>
+<p>Some example input templates of this function can be found under the tab of Code of this repository.</p>
+
 
 
 
