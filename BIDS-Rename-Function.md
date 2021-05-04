@@ -35,7 +35,7 @@
 <h2>Run the BIDS Rename Function</h2>
 <p>Before using this function, please make sure that your computer has installed <a href="https://github.com/bioimagesuiteweb/bisweb">BioImage Suite Web</a> library and configured its running environment. </p>
 
-<p>First, go to the <samp>biswebpython</samp> folder. Next, run the command line below:</p>
+<p>First, go to the <samp>biswebpython</samp> folder(/path/to/bisweb/library/biswebpython/). Next, run the command line below:</p>
 <code>
 python3 biswebpy.py bidsRename -i /path/to/my_dataset/ -dgr /path/to/demographic/file/ -o /output/path/
 </code>
