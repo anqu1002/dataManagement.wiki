@@ -39,6 +39,11 @@
 <code>
 python3 biswebpy.py bidsRename -i /path/to/my_dataset/ -dgr /path/to/demographic/file/ -o /output/path/
 </code>
+<p>If the biswebpython package has already installed globally(mrrc:cuda5), you can run the command line below instead:</p>
+<code>
+biswebpy bidsRename -i /path/to/my_dataset/ -dgr /path/to/demographic/file/ -o /output/path/
+</code>
+
 <p>where the <code>-i</code> specifies the path of your dataset. <code>-dgr</code> specifies the demographic file with task order information, which is used to add the missing task name information of your fMRI images. For detailed information of the demographic file, please check the Demographic File, <a href="https://github.com/anqu1002/dataManagement/wiki/Configuration-Files">Configuration Files</a>. <code>-o</code> flag specifies where to put your output files. This flag is optional, the outputs will be automatically saved to the parent folder of your input dataset if not specified. </p>. 
 
 &nbsp;
